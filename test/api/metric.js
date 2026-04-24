@@ -1,6 +1,5 @@
 var assert = require("assert");
 var client = require("../../lib/client");
-var extend = require("extend");
 var metric = require("../../lib/api/metric");
 var sinon = require("sinon");
 

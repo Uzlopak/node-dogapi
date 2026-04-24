@@ -1,6 +1,5 @@
 var assert = require("assert");
 var client = require("../../lib/client");
-var extend = require("extend");
 var embed = require("../../lib/api/embed");
 var sinon = require("sinon");
 var querystring = require("querystring");
